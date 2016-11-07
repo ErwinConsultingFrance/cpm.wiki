@@ -1,0 +1,39 @@
+Welcome to the cpm wiki!
+
+Cpm allows you to create, publish and install custom layouts
+
+
+# Install CWPM
+
+* Install node.js
+* npm install -all cwpm
+
+# Install Custom Layout
+
+the list of existing custom layout with evolve version can be found here https://raw.githubusercontent.com/casewise/evolve-layouts/master/layouts.json
+Follow the following step to add a custom layout to evolve
+
+* go in C:\Casewise\Evolve\Site\bin or the corresponding installation folder of Evolve
+* if not exist, create evolve.json file https://raw.githubusercontent.com/casewise/evolve-layouts/master/evolve.json
+* add the package you need in dependencies
+* cpm --install
+
+# Create a Custom Layout 
+
+* cpm --name CustomLayoutName
+* it strongly advice to create a github for your new layout
+
+# Publish a custom layout 
+
+Required:
+* ask access to https://github.com/casewise/evolve-layouts repository which contains all evolve custom layouts
+* clone this repository in the folder of your choice
+
+In your custom layout folder:
+
+* Fill in package.json fields : name, version, evolve-version
+* cpm --package (level of modification patch|minor|major)
+* cpm --register (path of evolve-layouts repository)
+* commit and push the modification in evolve-layouts repository
+
+
