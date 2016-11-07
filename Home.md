@@ -31,7 +31,8 @@ Required:
 
 In your custom layout folder:
 
-* Fill in package.json fields : name, version, evolve-version
+* Fill in package.json mandatory fields : name, version, evolve-version
+* It's strongly advised to fields non-mandatory fields : wiki,repository and description
 * cpm --package (level of modification patch|minor|major)
 * cpm --register (path of evolve-layouts repository)
 * commit and push the modifications in evolve-layouts repository
