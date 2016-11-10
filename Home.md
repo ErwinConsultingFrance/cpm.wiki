@@ -5,7 +5,7 @@ Cpm allows you to create, publish and install custom layouts
 
 # Install CWPM
 
-* Install node.js
+* Install [node.js](https://nodejs.org/en/)
 * npm install -all cwpm
 
 # Install Custom Layout
