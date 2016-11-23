@@ -15,9 +15,9 @@ https://github.com/casewise/evolve-layouts/blob/master/README.md
 Follow the following steps to add a custom layout to evolve
 
 * via windows command go in C:\Casewise\Evolve\Site\bin or the corresponding installation folder of Evolve
-* if not exist, create evolve.json file https://raw.githubusercontent.com/casewise/evolve-layouts/master/evolve.json
-* Add the package you need in dependencies
-* cpm --install 
+* cpm --install <Layout Name>
+* cpm --install will update your existing layouts and list the layouts availables
+* if there is a problem delete evolve.json 
 
 # Create a Custom Layout 
 
