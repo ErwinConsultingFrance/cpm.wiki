@@ -7,6 +7,7 @@ Cpm allows you to create, publish and install custom layouts
 
 * Install [node.js](https://nodejs.org/en/)
 * npm install -g cwpm
+* if the previous command fail, try : npm install --global --production windows-build-tools
 
 # Install Custom Layout
 
