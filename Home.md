@@ -9,10 +9,8 @@ Cpm allows you to create, publish and install custom layouts
 * npm install -g cwpm
 * if the previous command fail, 
 install http://landinghub.visualstudio.com/visual-cpp-build-tools
-
-then try : npm install --global --production windows-build-tools
-
-then redo npm install -g cwpm
+- then try : npm install --global --production windows-build-tools
+- then redo npm install -g cwpm
 
 # Install Custom Layout
 
