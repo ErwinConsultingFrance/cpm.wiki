@@ -18,9 +18,7 @@ Follow the following steps to add a custom layout to evolve
 * if it's the 1st time you use cpm install
 * cpm --install
 * then change the version of evolve in evolve.json to match your evolve
-
-
-* cpm --install Layout_Name
+** cpm --install Layout_Name
 * cpm --install will update your existing layouts and list the layouts availables
 * if there is a problem delete evolve.json 
 
