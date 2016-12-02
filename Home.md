@@ -16,11 +16,11 @@ Follow the following steps to add a custom layout to evolve
 
 * via windows command go in C:\Casewise\Evolve\Site\bin or the corresponding installation folder of Evolve
 * if it's the 1st time you use cpm install
-* cpm --install
-* then change the version of evolve in evolve.json to match your evolve
-  * cpm --install Layout_Name
-  * cpm --install will update your existing layouts and list the layouts availables
-  * if there is a problem delete evolve.json 
+  * cpm --install
+  * then change the version of evolve in evolve.json to match your evolve
+* cpm --install Layout_Name
+* cpm --install will update your existing layouts and list the layouts availables
+* if there is a problem delete evolve.json 
 
 # Create a Custom Layout 
 
