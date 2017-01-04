@@ -27,7 +27,7 @@ Follow the following steps to add a custom layout to evolve
 * cpm --install (this will update your existing layouts and list the layouts availables)
 * if there is a problem delete evolve.json 
 
-# Install Custom Layout (offline installation)
+# Install Custom Layout (Offline Installation)
 
 ## Downloading zip package
 
