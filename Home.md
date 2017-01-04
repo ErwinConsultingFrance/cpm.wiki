@@ -23,6 +23,28 @@ Follow the following steps to add a custom layout to evolve
 * cpm --install (this will update your existing layouts and list the layouts availables)
 * if there is a problem delete evolve.json 
 
+# Install Custom Layout (offline installation)
+
+## Downloading zip package
+
+* Go https://github.com/casewise/evolve-layouts/tree/master/dist
+* Select the zip file of the layout you want to install
+* for exemple Network-v0.4.0-evolve-v4.0.zip
+
+## Installation offline
+
+* unzip the zip file
+* Put the contenant of src in Casewise\Evolve\Site\bin\webDesigner\custom\Marketplace\libs\LAYOUT_NAME
+* Put the contenant of external in Casewise\Evolve\Site\bin\webDesigner\js\external
+* Put the contenant of modules in Casewise\Evolve\Site\bin\webDesigner\libs\modules
+* Put the contenant of fonts in Casewise\Evolve\Site\bin\webDesigner\fonts
+
+
+
+
+
+
+
 # Create a Custom Layout 
 
 * cpm --name CustomLayoutName
