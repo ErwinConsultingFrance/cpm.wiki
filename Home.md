@@ -3,13 +3,17 @@ Welcome to the cpm wiki!
 Cpm allows you to create, publish and install custom layouts
 
 
-# Install CWPM
+
+
+# Install Custom Layout (Online)
+
+## Install CWPM
 
 * Install [node.js](https://nodejs.org/en/)
 * npm install -g cwpm  
 Note : if module ncp is missing, please run **npm install -g ncp**
 
-# Install Custom Layout
+## Install Layout
 
 the list of existing custom layouts with evolve version can be found here 
 https://github.com/casewise/evolve-layouts/blob/master/README.md
