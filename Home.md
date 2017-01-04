@@ -47,6 +47,7 @@ Follow the following steps to add a custom layout to evolve
 
 * cpm --name CustomLayoutName
 * it's strongly advised to create a github for your new layout
+* if you need to load external libraries like D3js, look at FilterByExternalAssociation as exemple
 
 # Publish a custom layout 
 
