@@ -13,7 +13,7 @@ Cpm allows you to create, publish and install custom layouts
 ## Update CWPM 
 
 New features of cwpm are added everyweek, and you want to be update, it's strongly advised to run this command everyweek.
-* npm -update -g 
+* npm update -g 
 
 ## Install Layout
 
