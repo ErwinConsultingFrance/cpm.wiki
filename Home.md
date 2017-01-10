@@ -9,7 +9,11 @@ Cpm allows you to create, publish and install custom layouts
 
 * Install [node.js](https://nodejs.org/en/)
 * npm install -g cwpm  
-Note : if module ncp is missing, please run **npm install -g ncp**
+
+## Update CWPM 
+
+New features of cwpm are added everyweek, and you want to be update, it's strongly advised to run this command everyweek.
+* npm -update -g 
 
 ## Install Layout
 
