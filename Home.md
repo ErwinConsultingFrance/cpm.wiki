@@ -2,6 +2,7 @@ Welcome to the cpm wiki!
 
 Cpm allows you to create, publish and install custom layouts
 
+# Before install someone layout, please remove existing layout from the marketplace from your evolve if they haven't been installed by the 2 following procedure
 
 # Install Custom Layout (Online)
 
