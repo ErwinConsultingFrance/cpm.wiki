@@ -4,7 +4,7 @@ Cpm allows you to create, publish and install custom layouts
 
 # Precaution
 
-Before install someone layout, please remove existing layout from the marketplace from your evolve if they haven't been installed by the 2 following procedure
+Before starting, please remove existing layout that exists in the marketplace from your evolve. Then reinstall properly via offline or online install.
 
 # Install Custom Layout (Online)
 
