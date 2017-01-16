@@ -6,19 +6,24 @@ Cpm allows you to create, publish and install custom layouts
 
 Before starting, please remove from your evolve layout that are present in the marketplace. Then reinstall properly via offline or online install.
 
-All the command should be run as administrator on powershell
+All the command should be run as administrator
 
 # Install Custom Layout (Online)
 
 ## Install CWPM
 
-* Install [node.js](https://nodejs.org/en/)
-* npm install -g cwpm  
+* Install [node.js](https://nodejs.org/en/), use LTS version
+* open command console
+* type : npm install -g cwpm  
+
+if you have some problem, try to disable your anti-virus
+
 
 ## Update CWPM 
 
 New features of cwpm are added everyweek, and you want to be update, it's strongly advised to run this command everyweek.
-* npm update -g 
+* open command console
+* type : npm update -g 
 
 ## Install Layout
 
@@ -26,12 +31,12 @@ the list of existing custom layouts with evolve version can be found here
 https://github.com/casewise/evolve-layouts/blob/master/README.md
 Follow the following steps to add a custom layout to evolve
 
-* via windows command go in C:\Casewise\Evolve\Site\bin or the corresponding installation folder of Evolve
+* via windows command go in C:\Casewise\Evolve\Site\bin or the corresponding installation folder of Evolve by typing cd C:\Casewise\Evolve\Site\bin
 * if it's the 1st time you use cpm install
-  * cpm --install
-  * then change the version of evolve in evolve.json to match your evolve
-* cpm --install Layout_Name (this will install the layout into Marketplace/libs)
-* cpm --install (this will update your existing layouts and list the layouts availables)
+  * type cpm --install
+  * then change the version of evolve in C:\Casewise\Evolve\Site\bin\evolve.json to match your evolve
+* Type : cpm --install Layout_Name (this will install the layout into Marketplace/libs)
+* Type : cpm --install (this will update your existing layouts and list the layouts availables)
 * if there is a problem delete evolve.json 
 
 # Install Custom Layout (Offline Installation)
