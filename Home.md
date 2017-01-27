@@ -1,6 +1,7 @@
-Welcome to the cpm wiki!
+# How to Use Casewise Packet Manager
 
 Cpm allows you to create, publish and install custom layouts
+this documents can be found in pdf form at https://gitprint.com/wiki/casewise/cpm/Home.md
 
 # Warning
 
